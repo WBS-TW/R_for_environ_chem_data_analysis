@@ -12,33 +12,34 @@ editor_options:
 
 **( )** parentheses
 
--   Used for parameters/information to functions, e.g., c(1,2,3) 
+- Used for parameters/information to functions, e.g., c(1,2,3) 
 
 **\[ \]** brackets
 
--   Mostly used for indexing, i.e., getting location of an element, e.g. Mat\[1,3\] is value at row 1 and col 3
+- Mostly used for indexing, i.e., getting location of an element, e.g. Mat\[1,3\] is value at row 1 and col 3
 
 **{ }** curly brackets
 
--   Used for encompassing body (expressions) in a function
+- Used for encompassing body (expressions) in a function
 
 **/** forward slash
 
--   R uses forward slash `/` when indicating file path, which is different from Windows that uses backslash `\`. If you get an error when inputting a file path, then check if you have the correct forward slash (or you can also use double backslash `\\`).
+- R uses forward slash `/` when indicating file path, which is different from Windows that uses backslash `\`. If you get an error when inputting a file path, then check if you have the correct forward slash (or you can also use double backslash `\\`). Example:\
+  `D:/My_R_Project/test.R` and `D:\My_R_Project\test.R` are both the same.
 
 ## [Data types]{.underline} in R
 
 Basic data types in R can be divided into the following types:
 
--   `numeric` : (10.5, 55, 787)
+- `numeric` : (10.5, 55, 787)
 
--   `integer` (a.k.a. double) : (1L, 55L, 100L, where the letter "L" declares this as an integer)
+- `integer` (a.k.a. double) : (1L, 55L, 100L, where the letter "L" declares this as an integer)
 
--   `complex` : (9 + 3i, where "i" is the imaginary part)
+- `complex` : (9 + 3i, where "i" is the imaginary part)
 
--   `character` (a.k.a. string) : ("k", "R is exciting", "FALSE", "11.5")
+- `character` (a.k.a. string) : ("k", "R is exciting", "FALSE", "11.5")
 
--   `logical` (a.k.a. boolean) : (TRUE or FALSE)
+- `logical` (a.k.a. boolean) : (TRUE or FALSE). Notice that if you wrap logical in "" then these will be a character (as in the "FALSE" example above).
 
 We can use the `class()` function to check the data type of a variable:
 
@@ -118,15 +119,15 @@ str(object1)
 
 Below are some basic data structures in R:
 
--   `vectors`
--   `lists`
--   `matrices`
--   `dataframes`
--   `factors`
+- `vector`
+- `list`
+- `matrix`
+- `dataframe`
+- `factor`
 
 **Vectors**
 
--   `vectors`: also called `atomic vectors`, where all elements must be of the same basic data types.
+- `vector`: also called an `atomic vector`, where all elements must be of the same basic data types.
 
 ```{r}
 # A string vector
@@ -142,6 +143,23 @@ a_vector_integers1 <- c(99, 98)
 a_vector_integers2 <- c(1, 2, 3, 4, 5)
 
 str(a_vector_integers1)
+```
+
+We can extract single element (data point) from a vector
+
+```{r}
+a_vector_strings[1]
+
+```
+
+```{r}
+a_vector_strings[4]
+```
+
+We cannot extract an element if it is outside the boundary of the vector. The `a_vector_integers1` only has 2 elements and below operation will give`NA`.
+
+```{r}
+a_vector_integers1[3]
 ```
 
 What happens when we perform operations with two or more vectors of different length? First, we can use the `length()` function to check the length of a vector:
@@ -176,12 +194,17 @@ Finally, we can see that when performing addition operation of a_vector_integers
 ```{r}
 combine_vectors <- a_vector_integers1 + a_vector_integers2
 
+```
+
+The above "Warning" does not affect the result and operations will be executed, while "Error" will stop the operation.
+
+```{r}
 str(combine_vectors)
 ```
 
 R will therefore perform the element-wise operations `99+1`, `98+2`, `99+3`, `98+4`, `99+5`, and the resulting object will have the same length as a_vector_integers2.
 
-**Matrices**
+**Matrix**
 
 A matrix is a 2 dimensional data structure for vectors of the same datatype.
 
@@ -216,7 +239,7 @@ To check the dimension of the matrix, use `dim` function:
 dim(a_matrix_num)
 ```
 
-**Lists**
+**List**
 
 We can also store elements of different datatypes in list objects.
 
@@ -269,7 +292,7 @@ a_list[[1]]
 
 ```
 
-**Dataframes**
+**Dataframe**
 
 Dataframes are similar as lists but flattened into a 2-D rectangular form, similar as tables. The length of individual objects have to be the same.
 
@@ -300,10 +323,10 @@ See these videos:
 
 R is an object-oriented programming language with the fundamental design principle: Everything in R is an object. In R, objects can be:
 
--   Variables (e.g., a, b, result).
--   Functions (e.g., mean(), max(), sin()).
--   Connection handlers.
--   ...
+- Variables (e.g., a, b, result).
+- Functions (e.g., mean(), max(), sin()).
+- Connection handlers.
+- ...
 
 ### Operators in R
 
@@ -334,29 +357,39 @@ See: <https://www.w3schools.com/r/r_operators.asp>
 | %%       | Modulus (Remainder from division) | `10 %% 5` |
 | %/%      | Integer Division                  | x%/%y     |
 
+Subsetting operators
+
+| Operator | Name | Example |
+|----|----|----|
+| \[\] | Single bracket (subset) | x\[1:3\] first three elements, keeps class |
+| \[\[\]\] | Double bracket (extract) | l\[\[1\]\] contents of first list element |
+| \$ | Dollar sign (named extract) | df\$col column col as a vector |
+| \[\<- | Single bracket assignment | x\[2\] \<- 10 replace element 2 |
+| \[\[\<- | Double bracket assignment | l\[\["a"\]\] \<- 5 replace list element a |
+
 *Logical Operators*
 
-| Operator | Description                                                                       |
-|--------------|----------------------------------------------------------|
-| &        | Element-wise Logical AND operator. It returns TRUE if both elements are TRUE      |
-| &&       | Logical AND operator - Returns TRUE if both statements are TRUE                   |
-| \|       | Elementwise- Logical OR operator. It returns TRUE if one of the statement is TRUE |
-| \|\|     | Logical OR operator. It returns TRUE if one of the statement is TRUE.             |
-| !\|      | Logical NOT - returns FALSE if statement is TRUE                                  |
+| Operator | Description |
+|----|----|
+| & | Element-wise Logical AND operator. It returns TRUE if both elements are TRUE |
+| && | Logical AND operator - Returns TRUE if both statements are TRUE |
+| \| | Elementwise- Logical OR operator. It returns TRUE if one of the statement is TRUE |
+| \|\| | Logical OR operator. It returns TRUE if one of the statement is TRUE. |
+| !\| | Logical NOT - returns FALSE if statement is TRUE |
 
 *Other useful operators*
 
-| Operator | Description                                | Example                                                                |
-|---------------|---------------------|------------------------------------|
-| :        | Creates a series of numbers in a sequence  | 1:10 (creates a sequence from 1 to 10)                                 |
-| %in%     | Find out if an element belongs to a vector | 2%in%1:10 (check if 2 is found in the vector 1:10, evaluates to TRUE ) |
-| %\*%     | Matrix Multiplication                      | m \<- matrix(1:8, nrow=2); 2\*m (will multiply every element with 2)   |
+| Operator | Description | Example |
+|----|----|----|
+| : | Creates a series of numbers in a sequence | 1:10 (creates a sequence from 1 to 10) |
+| %in% | Find out if an element belongs to a vector | 2%in%1:10 (check if 2 is found in the vector 1:10, evaluates to TRUE ) |
+| %\*% | Matrix Multiplication | m \<- matrix(1:8, nrow=2); 2\*m (will multiply every element with 2) |
 
 ### [Loading or importing data files]{.underline} {#sec-loadfiles}
 
 See: <https://r-graphics.org/loading-a-delimited-text-data-file>, and <https://r-graphics.org/loading-data-from-an-excel-file>
 
-We will use a dataset in excel format from a study on PFAS levels in insects around a pond in Kumla in Sweden for our data analysis. You can find the dataset here: <https://github.com/WBS-TW/Course_R_for_environ_chem_data_analysis/tree/master/data>
+We will use a data set in excel format from a study on PFAS levels in insects around a pond in Kumla in Sweden for our data analysis. You can find the data set in the `/data` subfolder or here: <https://github.com/WBS-TW/Course_R_for_environ_chem_data_analysis/tree/master/data>
 
 ```{r}
 

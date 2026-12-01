@@ -7,17 +7,17 @@ editor_options:
 
 # Publish your data analysis in Quarto
 
--   Handbook on Quarto for R can be found here: <https://r4ds.hadley.nz/quarto.html>
+- Handbook on Quarto for R can be found here: <https://r4ds.hadley.nz/quarto.html>
 
--   You can either publish your book/webpage in Posit Cloud or Github Pages. Below are instructions on how to publish in these two platforms.
+- You can either publish your book/webpage in Posit Cloud or Github Pages. Below are instructions on how to publish in these two platforms.
 
 ## Publish your Quarto book in Posit Cloud
 
 You can directly publish your quarto book or website to Posit Cloud. You need to create an account to enable publishing of your website.
 
--   Make sure to click on the `Render Book` button on the `Build` tab to update the book with the newest changes.
+- Make sure to click on the `Render Book` button on the `Build` tab to update the book with the newest changes.
 
--   Click the `Publish the application or document` button (next to the Run button)
+- Click the `Publish the application or document` button (next to the Run button)
 
 Check: <https://quarto.org/docs/publishing/posit-cloud.html>
 
@@ -39,8 +39,8 @@ Then follow the same steps below for websites
 
 Tutorial: https://github.com/jtr13/website-template.
 
--   You've now left the template page and are viewing your new repo on GitHub. On the home page, click "Settings". Click the "Pages" section on the left. In the Build and Deployment section, set Source to "Deploy from a branch" (Classic Pages experience) and Branch to main with "/docs" folder. Click Save.
+- You've now left the template page and are viewing your new repo on GitHub. On the home page, click "Settings". Click the "Pages" section on the left. In the Build and Deployment section, set Source to "Deploy from a branch" (Classic Pages experience) and Branch to main with "/docs" folder. Click Save.
 
--   Click the little gear button near "About" on the top right side of the home page of the repo and check the "Use your Github Pages website" box under "Website". Click "Save changes". Test the link and you should see a web site with a stick figure on it. It may take a few minutes to build so if it's not working do a few more steps and then come back to check.
+- Click the little gear button near "About" on the top right side of the home page of the repo and check the "Use your Github Pages website" box under "Website". Click "Save changes". Test the link and you should see a web site with a stick figure on it. It may take a few minutes to build so if it's not working do a few more steps and then come back to check.
 
--   Click the green Code button, choose "HTTPS" and copy the link below.
+- Click the green Code button, choose "HTTPS" and copy the link below.

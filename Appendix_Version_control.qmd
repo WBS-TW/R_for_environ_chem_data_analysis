@@ -27,9 +27,9 @@ Register a github account: [https://github.com](https://github.com/)
 
 **a.** Download git for Windows here: https://gitforwindows.org/
 
--   NOTE: When asked about "Adjusting your PATH environment", make sure to select "Git from the command line and also from 3rd-party software".
+- NOTE: When asked about "Adjusting your PATH environment", make sure to select "Git from the command line and also from 3rd-party software".
 
--   Note that RStudio for Windows prefers for Git to be installed below C:/Program Files and this appears to be the default. This implies, for example, that the Git executable on my Windows system is found at C:/Program Files/Git/bin/git.exe. Unless you have specific reasons to otherwise, follow this convention.
+- Note that RStudio for Windows prefers for Git to be installed below C:/Program Files and this appears to be the default. This implies, for example, that the Git executable on my Windows system is found at C:/Program Files/Git/bin/git.exe. Unless you have specific reasons to otherwise, follow this convention.
 
 **b.** Install a Git client, such as GithubDesktop: https://desktop.github.com/
 
@@ -37,11 +37,11 @@ Register a github account: [https://github.com](https://github.com/)
 
 **a.** Create an SSH key pair
 
--   In RStudio, go to *Tools \> Global Options...\> Git/SVN \> Create RSA Key...*.
+- In RStudio, go to *Tools \> Global Options...\> Git/SVN \> Create RSA Key...*.
 
-    -   Passphrase is optional and needed when you want extra security
+  - Passphrase is optional and needed when you want extra security
 
--   After setting up the SSH key, Go to Tools \> Global Options...\> Git/SVN. click "View public key". Copy the key text to your clipboard (Ctrl+c).
+- After setting up the SSH key, Go to Tools \> Global Options...\> Git/SVN. click "View public key". Copy the key text to your clipboard (Ctrl+c).
 
 **b.** On Github: - Click on your profile pic in upper right corner - Go to Settings \> SSH and GPG keys. Click "New SSH key". - Paste your public key in the "Key" box. Give it an informative title, presumably repeating the descriptive comment (such as RStudio_LiU) you used above, during key creation. - Click "Add SSH key".
 
@@ -49,4 +49,4 @@ Register a github account: [https://github.com](https://github.com/)
 
 It is recommended to first create a new repository in Github and then link it to a new project in Rstudio [GitHub first, then RStudio](https://happygitwithr.com/new-github-first) or link an existing project to the created repository [Existing project, GitHub first](https://happygitwithr.com/existing-github-first)
 
--   **a. GitHub first, then RStudio**: follow these steps: https://happygitwithr.com/new-github-first#make-a-repo-on-github-2
+- **a. GitHub first, then RStudio**: follow these steps: https://happygitwithr.com/new-github-first#make-a-repo-on-github-2

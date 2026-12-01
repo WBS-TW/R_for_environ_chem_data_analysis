@@ -39,91 +39,101 @@ This is the handbook for the PhD course on ***R for environmental chemistry data
 
 The final report will be an online book with chapters with one containing a learning diary, and others should contain a scientific report documenting the descriptive analysis and visualization of environmental chemistry relevant data sets.
 
-[Start with R software]{.underline}
+### Start with R software
 
 <https://moderndive.com/1-getting-started.html>
 
--   Install R and RStudio
+------------------------------------------------------------------------
 
--   Install RTools
+- First **install** latest R ([The Comprehensive R Archive Network](https://mirrors.tuna.tsinghua.edu.cn/CRAN/))
 
--Install packages
+- Then install **RStudio** ([Download RStudio – RStudio User Guide](https://docs.posit.co/ide/user/download.html))
+
+- If you are using Windows, then also install **RTools** ([RTools: Toolchains for building R and R packages from source on Windows](https://cran.r-project.org/bin/windows/Rtools/))
+
+------------------------------------------------------------------------
+
+### Install packages
+
+Easiest way to install packages in RStudio: go to Tools -\> Install packages -\> write the name of the package.
 
 -Managing R with .Rprofile,..: <https://support.posit.co/hc/en-us/articles/360047157094-Managing-R-with-Rprofile-Renviron-Rprofile-site-Renviron-site-rsession-conf-and-repos-conf>
 
-#### Basic R
+### Basic R
 
--   Basic concepts
+- Basic concepts
 
--   Data types: vector, dataframe, list,...
+- Data types: vector, dataframe, list,...
 
--   Using base R functions: c, paste,..
+- Using base R functions: c, paste,..
 
--   Using functions from installed packages
+- Using functions from installed packages
 
 -- library()
 
 -- Use help "?"
 
--   If statements, for loops
+- If statements, for loops
 
--   Basic plotting
+- Basic plotting
 
--   Importing excel, csv,..
+- Importing excel, csv,..
 
 [Using version control with Git and Github]{.underline}
 
--   Version Control with Git and SVN: <https://support.posit.co/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN>
+- Version Control with Git and SVN: <https://support.posit.co/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN>
 
--   Happy Git and GitHub for the user: <https://happygitwithr.com/>
+- Happy Git and GitHub for the user: <https://happygitwithr.com/>
 
 [Writing and creating markdown documents]{.underline}
 
--   Markdown syntax: <https://quarto.org/docs/authoring/markdown-basics.html>
+- Markdown syntax: <https://quarto.org/docs/authoring/markdown-basics.html>
 
--   Quarto Books: <https://quarto.org/docs/books/>
+- Quarto Books: <https://quarto.org/docs/books/>
 
--   Quarto blog: <https://albert-rapp.de/posts/13_quarto_blog_writing_guide/13_quarto_blog_writing_guide.html>
+- Quarto blog: <https://albert-rapp.de/posts/13_quarto_blog_writing_guide/13_quarto_blog_writing_guide.html>
 
-#### Tidyverse
+### Tidyverse
 
--   Tidyverse concepts
+- Tidyverse concepts
 
--   The pipe: %\>% or \|\>  <https://www.tidyverse.org/blog/2023/04/base-vs-magrittr-pipe/>
+- The pipe: %\>% or \|\>  <https://www.tidyverse.org/blog/2023/04/base-vs-magrittr-pipe/>
 
--   ggplot2: <https://ggplot2.tidyverse.org/>
+- ggplot2: <https://ggplot2.tidyverse.org/>
 
--   dplyr: <https://dplyr.tidyverse.org/>
+- dplyr: <https://dplyr.tidyverse.org/>
 
--   pivot
+- pivot
 
 <!-- -->
 
--   tidyr: <https://tidyr.tidyverse.org/>
+- tidyr: <https://tidyr.tidyverse.org/>
 
--   readr, readxl: <https://readr.tidyverse.org/> ; <https://readxl.tidyverse.org/>
+- readr, readxl: <https://readr.tidyverse.org/> ; <https://readxl.tidyverse.org/>
 
-#### Interactive plotting with R
+### Interactive plotting with R
 
--   Javascript and htmlwidgets: <https://www.htmlwidgets.org/>
+- Javascript and htmlwidgets: <https://www.htmlwidgets.org/>
 
--   Plotly: <https://plotly.com/r/>  
+- Plotly: <https://plotly.com/r/>  
 
--   DT: <https://rstudio.github.io/DT/>
+- DT: <https://rstudio.github.io/DT/>
 
-#### Statistics
+### Statistics
 
--   Basic stats
+- Basic stats
 
--   Comparison between groups (t-test, K-W, ANOVA,...)
+- Comparison between groups (t-test, K-W, ANOVA,...)
 
--   Regression/correlation
+- Regression/correlation
 
--   Multivariate statistics (PCA, HCA,...)
+- Multivariate statistics (PCA, HCA,...)
 
-#### ChatGPT
+### Large language models
 
-#### Database (optional)
+To be added
+
+### Database
 
 -        Relational database management system, MySQL
 
@@ -157,19 +167,19 @@ Mastering Software Development in R: <https://bookdown.org/rdpeng/RProgDA/>
 
 To learn more about Quarto books visit:
 
--   <https://quarto.org/docs/books>
+- <https://quarto.org/docs/books>
 
--   <https://r4ds.hadley.nz/quarto.html>
+- <https://r4ds.hadley.nz/quarto.html>
 
--   <https://quarto.org/docs/computations/execution-options.html>
+- <https://quarto.org/docs/computations/execution-options.html>
 
 Some useful links to other R for data science books:
 
--   <https://www.r4epi.com/installing-r-and-rstudio>
+- <https://www.r4epi.com/installing-r-and-rstudio>
 
 For advanced R users
 
--   <http://adv-r.had.co.nz/>
+- <http://adv-r.had.co.nz/>
 
 **Session information with the versions of different packages**
 

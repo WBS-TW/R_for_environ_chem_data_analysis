@@ -186,21 +186,21 @@ See: <https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf>
 
 ggplot2 includes the general components:
 
--   data
+- data
 
--   mappings (aesthetics)
+- mappings (aesthetics)
 
--   geometric representation
+- geometric representation
 
--   statistics
+- statistics
 
--   facet
+- facet
 
--   coordinate space
+- coordinate space
 
--   labels
+- labels
 
--   theme
+- theme
 
 Example:
 
@@ -237,7 +237,7 @@ ggplot(aes(x = PFAS, y = Conc)) +
   ylab("Concentration of PFAS (ng/g) in solid samples")
 ```
 
-### NOT FINISHED (need to use same size scale for PFOS and PFBS)
+### NOT FINISHED! (need to use same size scale for PFOS and PFBS)
 
 We can add another layer of geom by mapping again different variables (e.g. PFOA \~ PFOS and PFOA \~PFBS)
 
@@ -333,7 +333,7 @@ PFAS_insects_long |>
 
 The above codes will match upper \[P\] and lower case \[p\] in the PFAS column. You can see that str_replace only replaces the first \[Pp\] with an underscore while str_replace_all will replace all \[Pp\] within each string.
 
-## purr
+## purrr
 
 <https://purrr.tidyverse.org/>
 

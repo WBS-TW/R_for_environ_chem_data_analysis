@@ -30,22 +30,22 @@ PFAS_insects_long <- PFAS_insects  |>  # shortcut for pipe Ctrl + shift + M
 
 <https://www.epa.gov/caddis-vol4/exploratory-data-analysis>
 
-![](images/data-science-explore.png)  
+![](images/data-science-explore.png)\
 <https://r4ds.had.co.nz/explore-intro.html>
 
 ## Tidy the data files for R
 
 Make sure to clean up and tidy your tables before importing into R.
 
--   Make sure that the tables have headers in the first row. Keep the variables as columns and samples as rows.
+- Make sure that the tables have headers in the first row. Keep the variables as columns and samples as rows.
 
--   Variable names should not start with a number or contain any special characters or space.
+- Variable names should not start with a number or contain any special characters or space.
 
--   If a variable contain multiple words, use either the camelCase or snake_case naming conventions:
+- If a variable contain multiple words, use either the camelCase or snake_case naming conventions:
 
-    -   camelCase: the first word is always in lowercase and every other word starts with a capital letter. The words are also not separated by spaces, dashes, or underscores.
+  - camelCase: the first word is always in lowercase and every other word starts with a capital letter. The words are also not separated by spaces, dashes, or underscores.
 
-    -   snake_case: each space is replaced with an underscore "\_" character, and words are written in lowercase.
+  - snake_case: each space is replaced with an underscore "\_" character, and words are written in lowercase.
 
 ## Installing Bioconductor packages
 
@@ -60,7 +60,6 @@ Check this site on how to install Bioconductor packages: <https://bioconductor.o
 skim(PFAS_isotopes)
 ```
 
-
 ## Exploratory statistics
 
 Which tests should I use?
@@ -69,14 +68,9 @@ Which tests should I use?
 
 [![Flow chart on choices of statistical tests](data/chart_statisticalanalysis.jpg)](https://doi.org/10.1016/j.aiia.2020.09.002)
 
-
-
 ### Testing normal distribution
 
-
 Q-Q plot
-
-
 
 ## Adding tables
 
